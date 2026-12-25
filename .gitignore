@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# ChromaDB
+chroma_data/
+
+# Build files
+dist/
+build/
+
+# Editor
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
